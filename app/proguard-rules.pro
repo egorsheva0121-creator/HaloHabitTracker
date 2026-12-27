@@ -1,0 +1,3 @@
+-keep class com.halo.habits.data.** { *; }
+-keep class * extends androidx.room.RoomDatabase
+-dontwarn androidx.wear.**
