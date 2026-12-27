@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Halo</string>
+    <string name="complication_label">Habit progress</string>
+    <string name="tile_label">Habits</string>
+    <string name="habits_today">Today</string>
+    <string name="no_habits">No habits yet</string>
+    <string name="add_habit">New habit</string>
+    <string name="edit_habit">Edit</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="confirm_delete">Delete this habit?</string>
+    <string name="name">Name</string>
+    <string name="goal_per_day">Daily goal</string>
+    <string name="days_of_week">Days</string>
+    <string name="color">Color</string>
+    <string name="icon">Icon</string>
+    <string name="reminders">Reminders</string>
+    <string name="stats">Stats</string>
+    <string name="streak">Streak</string>
+    <string name="day">day</string>
+    <string name="days">days</string>
+    <string name="week">Week</string>
+    <string name="month">Month</string>
+    <string name="progress_percent">%1$d%%</string>
+    <string name="done_of_total">%1$d / %2$d</string>
+    <string name="reminder_channel">Habit reminders</string>
+    <string name="reminder_title">Time for %1$s</string>
+    <string name="reminder_body">Keep your streak going</string>
+    <string name="undo">Undo</string>
+    <string name="completed">Done</string>
+    <string name="mon">M</string>
+    <string name="tue">T</string>
+    <string name="wed">W</string>
+    <string name="thu">T</string>
+    <string name="fri">F</string>
+    <string name="sat">S</string>
+    <string name="sun">S</string>
+</resources>
