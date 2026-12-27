@@ -65,7 +65,6 @@ dependencies {
     implementation("androidx.lifecycle:lifecycle-runtime-compose:2.8.7")
     implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.8.7")
 
-    // Wear OS
     implementation("androidx.wear:wear:1.3.0")
     implementation("androidx.wear.compose:compose-material:1.4.0")
     implementation("androidx.wear.compose:compose-foundation:1.4.0")
@@ -74,21 +73,15 @@ dependencies {
     implementation("androidx.compose.ui:ui-tooling-preview")
     debugImplementation("androidx.compose.ui:ui-tooling")
 
-    // Material icons
     implementation("androidx.compose.material:material-icons-extended")
 
-    // Room
     implementation("androidx.room:room-runtime:2.6.1")
     implementation("androidx.room:room-ktx:2.6.1")
     ksp("androidx.room:room-compiler:2.6.1")
 
-    // DataStore
     implementation("androidx.datastore:datastore-preferences:1.1.1")
-
-    // WorkManager
     implementation("androidx.work:work-runtime-ktx:2.10.0")
 
-    // Tiles
     implementation("androidx.wear.tiles:tiles:1.4.1")
     implementation("androidx.wear.tiles:tiles-material:1.4.1")
     implementation("androidx.wear.protolayout:protolayout:1.2.1")
@@ -97,9 +90,8 @@ dependencies {
     implementation("com.google.android.horologist:horologist-compose-tools:0.6.20")
     implementation("com.google.android.horologist:horologist-tiles:0.6.20")
 
-    // Complications
     implementation("androidx.wear.watchface:watchface-complications-data-source-ktx:1.2.1")
 
-    // Coroutines
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0")
+    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-guava:1.9.0")
 }
