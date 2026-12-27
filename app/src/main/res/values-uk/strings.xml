@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Halo</string>
+    <string name="complication_label">Прогрес звичок</string>
+    <string name="tile_label">Звички</string>
+    <string name="habits_today">Сьогодні</string>
+    <string name="no_habits">Поки немає звичок</string>
+    <string name="add_habit">Нова звичка</string>
+    <string name="edit_habit">Змінити</string>
+    <string name="save">Зберегти</string>
+    <string name="delete">Видалити</string>
+    <string name="confirm_delete">Видалити цю звичку?</string>
+    <string name="name">Назва</string>
+    <string name="goal_per_day">Ціль на день</string>
+    <string name="days_of_week">Дні</string>
+    <string name="color">Колір</string>
+    <string name="icon">Іконка</string>
+    <string name="reminders">Нагадування</string>
+    <string name="stats">Статистика</string>
+    <string name="streak">Серія</string>
+    <string name="day">день</string>
+    <string name="days">дні</string>
+    <string name="week">Тиждень</string>
+    <string name="month">Місяць</string>
+    <string name="progress_percent">%1$d%%</string>
+    <string name="done_of_total">%1$d з %2$d</string>
+    <string name="reminder_channel">Нагадування про звички</string>
+    <string name="reminder_title">Час для: %1$s</string>
+    <string name="reminder_body">Не зірви серію</string>
+    <string name="undo">Скасувати</string>
+    <string name="completed">Готово</string>
+    <string name="mon">Пн</string>
+    <string name="tue">Вт</string>
+    <string name="wed">Ср</string>
+    <string name="thu">Чт</string>
+    <string name="fri">Пт</string>
+    <string name="sat">Сб</string>
+    <string name="sun">Нд</string>
+</resources>
